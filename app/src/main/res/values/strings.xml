@@ -1,0 +1,58 @@
+<resources>
+    <!-- Nom de l'application -->
+    <string name="app_name">GlobeTrotter</string>
+
+    <!-- Écran 1 : Connexion -->
+    <string name="login_title">Espace Client &amp; Agent</string>
+    <string name="login_subtitle">Connectez-vous pour accéder à vos voyages planifiés</string>
+    <string name="hint_email">IDENTIFIANT / E-MAIL</string>
+    <string name="hint_password">MOT DE PASSE</string>
+    <string name="btn_login">Se connecter ➔</string>
+
+    <!-- Écran 2 : Tableau de bord / Accueil -->
+    <string name="badge_iata">● Agence Certifiée IATA</string>
+    <string name="welcome_user">Bonjour, %1$s ! ✈️</string>
+    <string name="welcome_subtitle">Explorez nos circuits touristiques organisés et préparez vos prochaines aventures.</string>
+
+    <string name="btn_nav_catalogue">Découvrir les programmes</string>
+    <string name="btn_nav_my_trips">Mes réservations</string>
+
+    <string name="card_invoices_title">Factures &amp; Reçus</string>
+    <string name="card_invoices_desc">Téléchargez vos reçus de paiement</string>
+
+    <string name="card_profile_title">Préférences Voyageur</string>
+    <string name="card_profile_desc">Gérer passeport &amp; options</string>
+
+    <!-- Écran 3 : Catalogue -->
+    <string name="catalogue_title">Catalogue des Circuits &amp; Séjours</string>
+    <string name="catalogue_subtitle">Sélectionnez un programme pour voir l\'itinéraire complet et réserver</string>
+
+    <!-- Écran 4 : Détails du voyage -->
+    <string name="itinerary_section_title">ITINÉRAIRE DU SÉJOUR</string>
+    <string name="price_per_person_label">Prix par personne</string>
+    <string name="btn_book_now">Réserver ce voyage</string>
+
+    <!-- Écran 5 : Validation & Paiement -->
+    <string name="payment_title">Paiement &amp; Confirmation</string>
+    <string name="payment_subtitle">Validez vos informations de réservation</string>
+    <string name="summary_section_title">RÉSUMÉ DU SÉJOUR</string>
+    <string name="total_amount_label">Montant total</string>
+    <string name="btn_confirm_payment">Confirmer et Payer la réservation</string>
+
+    <!-- Écran 6 : Confirmation & Reçu -->
+    <string name="receipt_success_title">Réservation Confirmée !</string>
+    <string name="receipt_success_desc">Votre billet a été généré et votre dossier est validé.</string>
+    <string name="receipt_dossier_num">N° de dossier</string>
+    <string name="receipt_destination">Destination</string>
+    <string name="receipt_total_paid">Total Réglé</string>
+    <string name="btn_go_to_my_trips">Voir mes réservations</string>
+
+    <!-- Écran 7 : Mes Voyages & Historique -->
+    <string name="my_trips_title">Mes Voyages &amp; Historique</string>
+    <string name="my_trips_subtitle">Liste des circuits affectés à votre compte voyageur</string>
+    <string name="badge_status_confirmed">Confirmé</string>
+    <string name="btn_pdf_ticket">📄 Billet PDF</string>
+
+    <!-- Écran 8 : Profil Utilisateur -->
+    <string name="btn_logout">Se déconnecter</string>
+</resources>

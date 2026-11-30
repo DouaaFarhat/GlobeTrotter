@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Arc double turquoise autour du globe -->
+    <path
+        android:fillColor="#18B4D4"
+        android:pathData="M31,58 C23,82 39,108 65,112 C80,114 94,107 102,95 C92,104 78,108 64,105 C43,101 31,80 37,60 Z" />
+    <path
+        android:fillColor="#18B4D4"
+        android:pathData="M39,62 C34,80 46,98 65,101 C77,103 88,98 95,89 C87,96 76,99 65,97 C49,94 40,78 44,63 Z" />
+
+    <!-- Globe terrestre (contour et océan clair) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#0D2B3E"
+        android:strokeWidth="1.5"
+        android:pathData="M68,48 A24,24 0 1,1 67.9,48 Z" />
+
+    <!-- Continents en bleu nuit (#0D2B3E) -->
+    <path
+        android:fillColor="#0D2B3E"
+        android:pathData="M53,54 C56,51 61,52 63,56 C64,59 60,62 58,65 C55,67 52,64 51,60 Z" />
+    <path
+        android:fillColor="#0D2B3E"
+        android:pathData="M57,68 C61,68 65,72 64,78 C63,84 59,90 56,91 C54,88 55,81 54,75 C54,71 55,68 57,68 Z" />
+    <path
+        android:fillColor="#0D2B3E"
+        android:pathData="M71,52 C76,50 83,52 86,57 C88,61 85,65 81,66 C78,66 76,63 73,63 C70,63 69,56 71,52 Z" />
+    <path
+        android:fillColor="#0D2B3E"
+        android:pathData="M73,68 C78,67 85,69 87,74 C88,79 84,87 80,89 C77,89 75,83 74,77 C73,73 71,70 73,68 Z" />
+
+    <!-- Avion en plein vol -->
+    <!-- Aile arrière -->
+    <path
+        android:fillColor="#0D2B3E"
+        android:pathData="M43,47 L36,33 L44,32 L52,43 Z" />
+    <!-- Empennage turquoise -->
+    <path
+        android:fillColor="#18B4D4"
+        android:pathData="M37,55 L26,52 L31,48 L43,50 Z" />
+    <!-- Aile gauche -->
+    <path
+        android:fillColor="#0D2B3E"
+        android:pathData="M62,36 L28,28 L33,24 L72,30 Z" />
+    <!-- Fuselage blanc bordé bleu nuit -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#0D2B3E"
+        android:strokeWidth="2.2"
+        android:pathData="M37,54 L94,20 C102,15 109,15 111,19 C112,23 107,29 98,34 L45,58 Z" />
+    <!-- Dessous du fuselage bleu nuit -->
+    <path
+        android:fillColor="#0D2B3E"
+        android:pathData="M45,57 L98,33 C106,29 110,24 110,21 L42,54 Z" />
+    <!-- Réacteur gauche -->
+    <path
+        android:fillColor="#0D2B3E"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.2"
+        android:pathData="M59,34 L67,29 C70,27 74,32 71,35 L63,40 Z" />
+    <path
+        android:fillColor="#18B4D4"
+        android:pathData="M69,28 A3.5,3.5 0 1,1 68.9,28 Z" />
+    <!-- Réacteur droit -->
+    <path
+        android:fillColor="#0D2B3E"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.2"
+        android:pathData="M85,44 L93,39 C96,37 100,42 97,45 L89,50 Z" />
+    <path
+        android:fillColor="#18B4D4"
+        android:pathData="M95,38 A3.5,3.5 0 1,1 94.9,38 Z" />
+
+</vector>

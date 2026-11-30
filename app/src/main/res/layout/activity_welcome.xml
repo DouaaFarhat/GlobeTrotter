@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0A3C49">
+
+    <!-- Image plein écran de plage au coucher du soleil -->
+    <ImageView
+        android:id="@+id/imgWelcomeBg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="Arrière-plan accueil"
+        android:scaleType="centerCrop" />
+
+    <!-- Dégradé léger pour la lisibilité -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#400A3C49" />
+
+    <!-- Contenu centré et boutons en bas -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1.2" />
+
+        <!-- Titre principal Serif Italic -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="serif"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp"
+            android:shadowColor="#66000000"
+            android:shadowDx="0"
+            android:shadowDy="3"
+            android:shadowRadius="8"
+            android:text="Explore\nThe Beauty\nOf The\nWorld"
+            android:textColor="#FFFFFF"
+            android:textSize="38sp"
+            android:textStyle="italic|bold" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="0.6" />
+
+        <!-- 1. Bouton "Se connecter à votre compte" -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLoginWelcome"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:text="Se connecter à votre compte"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:backgroundTint="#1E293B"
+            app:cornerRadius="27dp"
+            app:elevation="6dp" />
+
+        <!-- 2. Bouton "Explorer sans compte ➔" -> CatalogueActivity -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnExploreGuest"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="12dp"
+            android:text="Explorer sans compte ➔"
+            android:textColor="#0A3C49"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:backgroundTint="#FFFFFF"
+            app:cornerRadius="27dp"
+            app:elevation="6dp" />
+
+        <!-- 3. Lien "S'inscrire" -->
+        <TextView
+            android:id="@+id/tvRegisterLink"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Vous n'avez pas de compte ? S'inscrire"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="8dp"
+            android:gravity="center"
+            android:text="En continuant, vous acceptez nos Conditions et Politique de confidentialité"
+            android:textColor="#E0FBFD"
+            android:textSize="10sp" />
+
+    </LinearLayout>
+
+</RelativeLayout>

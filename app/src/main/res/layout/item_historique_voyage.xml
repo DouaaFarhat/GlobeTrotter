@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="16dp"
+    app:cardBackgroundColor="#E0FBFD"
+    app:cardCornerRadius="22dp"
+    app:cardElevation="5dp"
+    app:strokeColor="#F4FEFF"
+    app:strokeWidth="1.5dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Image avec badge Pays (en haut à gauche) et Statut (en bas à droite) -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="155dp">
+
+            <ImageView
+                android:id="@+id/imgHistVoyage"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="Destination effectuée"
+                android:scaleType="centerCrop" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="#33000000" />
+
+            <!-- Badge Pays -->
+            <TextView
+                android:id="@+id/tvHistPays"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="12dp"
+                android:background="#CC0A3C49"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="4dp"
+                android:text="TURQUIE"
+                android:textColor="#FFFFFF"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+            <!-- Badge N° de Dossier en haut à droite -->
+            <TextView
+                android:id="@+id/tvHistDossier"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_margin="12dp"
+                android:background="#E6FFFFFF"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="4dp"
+                android:text="#GT-2026-4812"
+                android:textColor="#0A3C49"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+            <!-- Badge Statut (Effectué / Confirmé) en bas à droite -->
+            <TextView
+                android:id="@+id/tvHistStatut"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentBottom="true"
+                android:layout_margin="12dp"
+                android:background="#10B981"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="4dp"
+                android:text="✓ Voyage effectué"
+                android:textColor="#FFFFFF"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+        </RelativeLayout>
+
+        <!-- Détails du voyage effectué -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/tvHistDateDuree"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📅 Octobre 2026  •  6 Jours / 5 Nuits"
+                android:textColor="#155E75"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvHistTitre"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:fontFamily="serif"
+                android:text="Cappadocia Magique et Montgolfières"
+                android:textColor="#0A3C49"
+                android:textSize="18sp"
+                android:textStyle="italic|bold" />
+
+            <TextView
+                android:id="@+id/tvHistVoyageurs"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="👥 2 Voyageurs  •  Vol + Hôtel Troglodyte inclus"
+                android:textColor="#334155"
+                android:textSize="12sp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginVertical="12dp"
+                android:background="#99DFE4" />
+
+            <!-- Montant réglé + Bouton Voir le reçu -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="MONTANT RÉGLÉ"
+                        android:textColor="#155E75"
+                        android:textSize="9sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tvHistPrix"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="3500 DT"
+                        android:textColor="#059669"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnVoirBillet"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:paddingHorizontal="16dp"
+                    android:text="Voir le billet ➔"
+                    android:textColor="#FFFFFF"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    app:backgroundTint="#0A3C49"
+                    app:cornerRadius="20dp" />
+            </RelativeLayout>
+        </LinearLayout>
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

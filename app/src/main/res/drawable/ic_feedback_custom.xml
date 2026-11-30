@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="36dp"
+    android:viewportWidth="36"
+    android:viewportHeight="36">
+    <!-- Pastille turquoise en arrière-plan -->
+    <path
+        android:fillColor="#99DFE4"
+        android:pathData="M20,14m-7.5,0a7.5,7.5 0,1 1,15 0a7.5,7.5 0,1 1,-15 0" />
+    <!-- Contour de la bulle -->
+    <path
+        android:strokeColor="#0A3C49"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M10,10h13c1.66,0 3,1.34 3,3v8c0,1.66 -1.34,3 -3,3h-7l-4.5,3.8V24H10c-1.66,0 -3,-1.34 -3,-3v-8c0,-1.66 1.34,-3 3,-3z" />
+    <!-- Cœur plein au centre -->
+    <path
+        android:fillColor="#0A3C49"
+        android:pathData="M16.5,21.2l-0.65,-0.59C13.55,18.52 12,17.12 12,15.4c0,-1.4 1.1,-2.5 2.5,-2.5 0.79,0 1.55,0.37 2,0.95 0.45,-0.58 1.21,-0.95 2,-0.95 1.4,0 2.5,1.1 2.5,2.5 0,1.72 -1.55,3.12 -3.85,5.22L16.5,21.2z" />
+    <!-- Trois rayons en haut à droite -->
+    <path
+        android:strokeColor="#0A3C49"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M26.5,6.5v2.2M29.2,9.2l1.6,-1.6M30,12.5h2.2" />
+</vector>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.globetrotter">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.GlobeTrotter">
+
+        <!-- Écran d'accueil/Bienvenue -->
+        <activity
+            android:name=".activities.WelcomeActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Connexion & Authentification -->
+        <activity android:name=".activities.LoginActivity" />
+
+        <!-- Écran Principal -->
+        <activity android:name=".activities.HomeActivity" />
+
+        <!-- Catalogue & Détails -->
+        <activity android:name=".activities.CatalogueActivity" />
+        <activity android:name=".activities.DetailVoyageActivity" />
+
+        <!-- Navigation 3 Onglets (Historique, Avis, Profil) -->
+        <activity android:name=".activities.MesVoyagesActivity" />
+        <activity android:name=".activities.ReviewsActivity" />
+        <activity android:name=".activities.ProfileActivity" />
+
+        <!-- Paiement & Reçu -->
+        <activity android:name=".activities.PaymentActivity" />
+        <activity android:name=".activities.ReceiptActivity" />
+
+    </application>
+
+</manifest>
